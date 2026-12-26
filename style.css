@@ -32,3 +32,4 @@ footer{padding:26px 0;color:var(--mute);font-size:15px}
 @media(max-width:400px){.brand{font-size:18px}dl{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#toast{transition:none}}
 @media print{body>*:not(main),main>*:not(.qr),.qr>div:last-child{display:none!important}.qr{display:block;padding:0}.stand{width:90mm;margin:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.nw{white-space:nowrap}.url{margin-top:8px;font-weight:600;font-size:15px;overflow-wrap:anywhere}

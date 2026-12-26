@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>आरोग्य मेडिकल स्टोर, हरदोई (सैंपल वेबसाइट)</title>
+<meta name="description" content="मेडिकल स्टोर के लिए सैंपल वेबसाइट: लाइसेंस, फार्मासिस्ट, दवा स्टॉक और QR कोड एक जगह.">
+<meta property="og:title" content="मेडिकल स्टोर की वेबसाइट ऐसी दिखेगी">
+<meta property="og:description" content="लाइसेंस, फार्मासिस्ट, हर हफ्ते का दवा स्टॉक और काउंटर QR. सैंपल देखें.">
+<meta property="og:image" content="https://rgxyzrg-hue.github.io/medicalstore/og.jpg">
+<meta name="theme-color" content="#0c3a35">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230c3a35'/><path d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="demo">यह सैंपल वेबसाइट है। नाम, लाइसेंस और स्टॉक असली नहीं हैं।</p>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg><span>आरोग्य मेडिकल स्टोर</span></a>
+  <nav aria-label="मुख्य"><a href="#stock">दवा स्टॉक</a><a href="#licence">लाइसेंस</a><a href="#qr">QR कोड</a><a href="#visit">पता</a></nav>
+  <button class="btn small" data-demo="यहाँ आपकी दुकान का नंबर जुड़ेगा">कॉल करें</button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <p class="open" id="open"></p>
+    <h1>दवा है या नहीं, घर से देख लीजिए।</h1>
+    <p class="lead">दुकान का ताज़ा स्टॉक, लाइसेंस और फार्मासिस्ट की पूरी जानकारी एक जगह।</p>
+    <form class="search" id="hs" role="search"><label class="sr" for="hq">दवा का नाम</label><input id="hq" type="search" placeholder="दवा का नाम, जैसे Paracetamol" autocomplete="off"><button class="btn">खोजें</button></form>
+  </div>
+  <svg id="shelf" class="shelf" viewBox="0 0 520 440" role="img" aria-label="दवाओं से सजी शेल्फ का चित्र"></svg>
+</div></section>
+
+<section id="stock" class="wrap sec">
+  <div class="head"><h2>दवा स्टॉक</h2><p>आखिरी अपडेट: <b id="upd"></b>। स्टॉक हर हफ्ते अपडेट होता है।</p></div>
+  <div class="tools"><label class="sr" for="q">स्टॉक में खोजें</label><input id="q" type="search" placeholder="दवा खोजें" autocomplete="off"><label class="sr" for="cat">श्रेणी</label><select id="cat"></select><span id="count" aria-live="polite"></span></div>
+  <ul class="list" id="list"></ul>
+  <button class="more" id="more">पूरा स्टॉक देखें</button>
+  <p class="note">यह सूची सिर्फ़ जानकारी के लिए है, यहाँ ऑनलाइन बिक्री नहीं होती। पर्चे वाली दवा दुकान पर डॉक्टर का पर्चा दिखाने पर ही मिलेगी।</p>
+</section>
+
+<section id="licence" class="lic"><div class="wrap">
+  <div class="head"><h2>लाइसेंस और फार्मासिस्ट</h2><p>ग्राहक और विभाग, दोनों के लिए खुली जानकारी।</p></div>
+  <div class="cert">
+    <dl>
+      <div><dt>दुकान का नाम</dt><dd>आरोग्य मेडिकल स्टोर</dd></div>
+      <div><dt>लाइसेंस धारक</dt><dd>धारक का नाम (सैंपल)</dd></div>
+      <div><dt>फॉर्म 20</dt><dd>DEMO-20-000000</dd></div>
+      <div><dt>फॉर्म 21</dt><dd>DEMO-21-000000</dd></div>
+      <div class="full"><dt>लाइसेंस वाला परिसर</dt><dd>दुकान नं. 00, मुख्य बाज़ार, हरदोई, उत्तर प्रदेश 241001</dd></div>
+    </dl>
+    <div class="pharm">
+      <svg viewBox="0 0 120 140" role="img" aria-label="फार्मासिस्ट की फोटो की जगह"><rect width="120" height="140" rx="8" fill="#cfe3dd"/><circle cx="60" cy="54" r="23" fill="#8a5a3c"/><path d="M36 51c-1-24 11-32 25-32s25 9 23 32c-5-9-9-14-16-15-11 3-25 2-32 15z" fill="#1d2523"/><path d="M12 140c0-36 20-52 48-52s48 16 48 52z" fill="#fff"/><path d="M47 88l13 20 13-20-13 5z" fill="#0c3a35"/><path d="M60 108v32" stroke="#b9cbc6" stroke-width="2"/><path d="M80 114h14v13H80z" fill="none" stroke="#b9cbc6" stroke-width="2"/></svg>
+      <div><h3>पंजीकृत फार्मासिस्ट</h3><p class="pn">फार्मासिस्ट का नाम (सैंपल)</p><p>रजिस्ट्रेशन नं. DEMO-00000</p><p>यहाँ असली फोटो लगेगी</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="qr" class="wrap sec qr">
+  <div class="stand" id="stand"><p class="sn">आरोग्य मेडिकल स्टोर</p><img src="qr.svg" alt="इस वेबसाइट का QR कोड" width="220" height="220"><p class="st">स्टॉक और लाइसेंस देखने के लिए स्कैन करें</p></div>
+  <div><h2>काउंटर के लिए QR कोड</h2><p class="lead">ग्राहक फोन से स्कैन करे और यही वेबसाइट खुल जाए। कार्ड छापकर बिलिंग काउंटर पर रखिए।</p><button class="btn" onclick="print()">QR कार्ड प्रिंट करें</button></div>
+</section>
+
+<section id="visit" class="visit"><div class="wrap">
+  <div><h2>दुकान पर आइए</h2><p class="lead">मुख्य बाज़ार, हरदोई, उत्तर प्रदेश 241001</p><div class="acts"><button class="btn light" data-demo="यहाँ आपकी दुकान का नंबर जुड़ेगा">कॉल करें</button><button class="btn line" data-demo="यहाँ आपकी दुकान का WhatsApp जुड़ेगा">WhatsApp पर पूछें</button><button class="btn line" data-demo="यहाँ Google Maps पर आपकी दुकान खुलेगी">रास्ता देखें</button></div></div>
+  <table><caption>खुलने का समय</caption><tr><th>सोमवार से शनिवार</th><td>सुबह 8 से रात 10</td></tr><tr><th>रविवार</th><td>सुबह 9 से रात 8</td></tr></table>
+</div></section>
+</main>
+<footer class="wrap">आरोग्य मेडिकल स्टोर एक काल्पनिक नाम है। सैंपल वेबसाइट: RG with AI, हरदोई।</footer>
+<div id="toast" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
